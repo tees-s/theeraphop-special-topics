@@ -2,7 +2,8 @@ import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css'; // Import สไตล์ที่เราเขียนไว้
 
-const API_URL = "http://localhost:5000/tasks";
+/* const API_URL = "http://localhost:5000/tasks"; */
+const API_URL = "https://theeraphop-special-topics.onrender.com/tasks";
 
 function App() {
   const [tasks, setTasks] = useState([]);
